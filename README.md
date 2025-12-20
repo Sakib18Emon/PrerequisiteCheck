@@ -72,3 +72,90 @@ This application solves these problems through a **visual, interactive, and algo
 
 ## 🏗️ Project Structure
 
+
+---
+
+## 🚀 How to Run
+
+### ✅ Requirements
+- Java JDK 8 or higher
+- Any Java IDE (IntelliJ IDEA / Eclipse / NetBeans)
+
+### ▶️ Run Steps
+1. Open the project in your IDE  
+2. Compile and run:
+   ```bash
+   javac PrerequisiteChecker.java
+   java PrerequisiteChecker
+
+The GUI window will launch automatically
+
+🧪 Predefined Data
+
+The application initializes with:
+
+4 academic years
+
+8 semesters
+
+Core subjects such as:
+
+Mathematics
+
+Physics
+
+Chemistry
+
+Biology
+
+Computer Science
+
+Economics
+
+English
+
+History
+
+This allows immediate testing without manual setup.
+
+🎓 Academic & Practical Use Cases
+
+University course planning tools
+
+Academic advising systems
+
+Curriculum dependency analysis
+
+Data structures & algorithms coursework
+
+Java Swing practice projects
+
+Portfolio demonstration for internships
+
+🔮 Possible Enhancements
+
+Persistent storage (file or database)
+
+Graph visualization (nodes & edges)
+
+Cycle detection in prerequisites
+
+Export course plans as PDF
+
+Web-based version (JavaFX / Spring Boot)
+
+👨‍💻 Author
+
+Developed as an academic and learning-focused Java project
+to demonstrate algorithmic thinking, OOP design, and GUI development.
+
+⭐ Support
+
+If you find this project useful:
+
+⭐ Star the repository
+
+🍴 Fork and extend
+
+🧠 Use it for learning & practice
+
