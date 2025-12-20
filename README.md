@@ -145,6 +145,7 @@ Export course plans as PDF
 Web-based version (JavaFX / Spring Boot)
 
 👨‍💻 Author
+"MD SAKIB HASAN EMON"
 
 Developed as an academic and learning-focused Java project
 to demonstrate algorithmic thinking, OOP design, and GUI development.
